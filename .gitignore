@@ -1,1 +1,15 @@
+# Variables de entorno (datos sensibles)
 .env
+.env.*
+!.env.example
+
+# Dependencias
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
